@@ -23,7 +23,3 @@ The records live only on the Laser PC. Your phone can view and edit them over **
 4. On the phone, open that address (like `http://100.x.x.x:8091`) in the browser, enter the PIN, and add it to your Home Screen.
 
 Gmail, the PIN and the NocoDB import can only be changed on the Laser PC itself.
-
-## Importing from NocoDB
-
-If you used the older NocoDB setup, Setup → **Import from NocoDB…** copies every client, order, email log entry and file. Choose the old settings file (`C:\nocodb\.env`) when asked. NocoDB itself is only read, never changed.
