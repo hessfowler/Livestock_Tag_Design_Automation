@@ -14,6 +14,8 @@ The app has three tabs: **Tag Jobs**, **Clients & Orders** and **Tag Color Setti
 | `Mac/` | `Tag Automation-0.3.0.dmg`, the Mac installer |
 | `Windows/` | `Tag Automation Setup 0.3.0.exe`, the Windows installer (64-bit) |
 | `Documentation/` | How to install and use the app |
+| `Engraving Templates/` | Templates to use for manual tag design |
+| `Excel Order Sheets/` | The layout *required* for information to be entered - One row is one tag |
 
 ## Quick start
 
