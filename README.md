@@ -1,6 +1,6 @@
 # Tag Automation 0.3.0
 
-Tag Automation turns livestock ear-tag orders into laser files that are ready to burn in **xTool Creative Space** (`.xs`) and **LightBurn** (`.lbrn2`). Each tag color gets its own laser settings.
+Tag Automation is a system built for and by Fowler Graphics. This system turns livestock ear-tag orders into laser files that are ready to burn in **xTool Creative Space** (`.xs`) and **LightBurn** (`.lbrn2`). Each tag color gets its own laser settings.
 
 Install it on your **Laser PC**, the computer that runs xTool or LightBurn. Everything stays on that computer: color settings, templates, clients, orders and the laser files it makes. Nothing needs another computer or a server.
 
