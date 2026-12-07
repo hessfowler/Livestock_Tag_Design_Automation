@@ -1,5 +1,5 @@
 [README.md](https://github.com/user-attachments/files/35997392/README.md)
-# Tag Automation 0.3.0
+# Livestock Tag Design Automation 0.3.0
 
 Tag Automation turns livestock ear-tag orders into laser files that are ready to burn in **xTool Creative Space** (`.xs`) and **LightBurn** (`.lbrn2`). Each tag color gets its own laser settings.
 
